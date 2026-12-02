@@ -1,0 +1,20 @@
+{
+ "name": "مصادر | دليل تعلم أي مجال",
+ "short_name": "مصادر",
+ "description": "دليل روابط مجانية لتعلم أي مجال",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f3f5fb",
+ "theme_color": "#2447d6",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}
